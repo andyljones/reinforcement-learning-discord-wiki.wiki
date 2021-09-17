@@ -35,6 +35,7 @@ Would you like to present? Great! Feel free to add yourself to the table below, 
 
 | Date | Presenter | Title |
 |------|-----------|-------|
+| 29/05/2021 | @idiotpotato | Curiosity in Reinforcement Learning
 
 ### Previous presentations
 | Date | Presenter | Title |
