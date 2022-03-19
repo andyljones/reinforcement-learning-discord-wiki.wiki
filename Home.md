@@ -60,7 +60,7 @@ If you've had a good experience with a resource, edit this page and increment th
    * Unlike all the other materials listed here, this is not free. Our opinions on paywalled courses are divided, so take this as a qualified recommendation - only go down this route if you have a strong preference for MOOC-style learning. If you don't, any of the other free material is just as good.
 
 ### Miscellaneous
- * 3👍 [Lilian Weng's Blog on RL](https://lilianweng.github.io/lil-log/tag/reinforcement-learning), a *phenomenal* set of survey posts on different areas of RL.
+ * 3👍 [Lilian Weng's Blog on RL](https://lilianweng.github.io/tags/reinforcement-learning/), a *phenomenal* set of survey posts on different areas of RL.
  * 3👍 [TalkRL Podcast](https://www.talkrl.com/) is all about Reinforcement Learning
  * 1👍 [Jordi Torres's article series](https://torres.ai/deep-reinforcement-learning-explained-series/), a very beginner friendly take on introduction to deep-rl.
 
