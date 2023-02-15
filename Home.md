@@ -144,6 +144,5 @@ The [paperswithcode](https://www.paperswithcode.com/datasets?mod=environment) li
  * [MiniGrid](https://github.com/maximecb/gym-minigrid): Minimalistic Gridworld Environment
  * [endtoendAI](https://www.endtoend.ai/envs/): compilation of RL environments
  * [List of environments and competitions for RL and AI training](https://github.com/dbobrenko/ai-learning-environments)
- * [Official OpenAI environments](https://www.gymlibrary.dev/), and third party environments *Note* that: the original [link]
-(https://github.com/openai/gym/blob/master/docs/environments.md) is no longer available.
+ * [Official OpenAI environments](https://www.gymlibrary.dev/), and third party environments *Note* that: the original [link](https://github.com/openai/gym/blob/master/docs/environments.md) is no longer available.
  * [Awesome RL environment list](https://github.com/clvrai/awesome-rl-envs)
