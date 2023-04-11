@@ -49,7 +49,7 @@ If you've had a good experience with a resource, edit this page and increment th
 
 ### Written Introductions
  * 6👍 [Spinning Up](https://spinningup.openai.com/) is somewhere between an extended tutorial and a short course, with a practical bent. 
- * 7👍 [Sutton & Barto's *Introduction to Reinforcement Learning*](http://incompleteideas.net/book/RLbook2020.pdf) is the standard intro textbook.
+ * 8👍 [Sutton & Barto's *Introduction to Reinforcement Learning*](http://incompleteideas.net/book/RLbook2020.pdf) is the standard intro textbook.
  * 1👍 [Deep Reinforcement Learning Series](https://medium.com/@jonathan_hui/rl-deep-reinforcement-learning-series-833319a95530) by [Jonathan Hui](https://medium.com/@jonathan_hui)
  * 1👍 [Algorithms for Decision Making](http://algorithmsbook.com/) by Mykel J. Kochenderfer, Tim A. Wheeler, and Kyle H. Wray. Great introduction for RL. Lots of great resources on various subjects. 
 
@@ -65,8 +65,8 @@ If you've had a good experience with a resource, edit this page and increment th
  * 1👍 [Jordi Torres's article series](https://torres.ai/deep-reinforcement-learning-explained-series/), a very beginner friendly take on introduction to deep-rl.
 
 ### Frameworks and Libraries
- * 2👍 [Stable Baselines in Pytorch (SB3)](https://stable-baselines3.readthedocs.io/en/master/), a set of robust, reliable implementations of RL algorithms.
- * 2👍 [RLlib by Ray](https://docs.ray.io/en/master/rllib.html), one of the better attempts at plug-n-play distributed RL.
+ * 3👍 [Stable Baselines in Pytorch (SB3)](https://stable-baselines3.readthedocs.io/en/master/), a set of robust, reliable implementations of RL algorithms.
+ * 3👍 [RLlib by Ray](https://docs.ray.io/en/master/rllib.html), one of the better attempts at plug-n-play distributed RL.
  * 1👍 [CleanRL](https://github.com/vwxyzjn/cleanrl/tree/master/cleanrl), a set of single-file implementations of basic RL algorithms.
  * 1👍 [AI Traineree](https://github.com/laszukdawid/ai-traineree), simple implementations with agents/envs being independent.
 
