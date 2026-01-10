@@ -47,7 +47,7 @@ Would you like to present? Great! Feel free to add yourself to the table below, 
 | 13/03/2021 | dawid | [Agents Bar](https://agents.bar): A platform to run RL agents online |
 | 27/02/2021 | Joseph Suarez | [Neural MMO](https://jsuarez5341.github.io/): A massively multiagent environment for emergent intelligence research |
 | 20/02/2021 | hackeronsteriods | Journey in building [Hearthstone](https://playhearthstone.com/) bot |
-| 14/02/2021 | justinkterry | [Petting Zoo](https://www.pettingzoo.ml/): Multi-Agent Reinforcement Learning Environments|
+| 14/02/2021 | Jordan Terry | [Petting Zoo](https://www.pettingzoo.ml/): Multi-Agent Reinforcement Learning Environments|
 | 02/01/2021 | CireNeikual | Bio-Inspired Online RL |
 | 12/12/2020 | Bam4d | [Griddly](https://griddly.readthedocs.io/en/latest/): A platform for AI research in games |
 | 05/12/2020 | Costa | DRL in RTS Games |
